@@ -1,0 +1,51 @@
+{
+  "categorical_distributions": {
+    "aeStat": {
+      "0": 2233,
+      "1": 10934,
+      "9": 878
+    },
+    "anstKl": {
+      "1": 10746,
+      "2": 1874,
+      "3": 502,
+      "4": 421,
+      "5": 316,
+      "6": 116,
+      "7": 40,
+      "8": 22,
+      "Övriga kategorier (sammanslagna)": 8
+    },
+    "reklamSparrTyp": {
+      "1": 13982,
+      "2": 63
+    },
+    "sniAvdelning": {
+      " ": 1085,
+      "A": 2690,
+      "B": 13,
+      "C": 459,
+      "D": 18,
+      "E": 42,
+      "F": 908,
+      "G": 872,
+      "H": 270,
+      "I": 307,
+      "J": 163,
+      "K": 388,
+      "L": 333,
+      "M": 1177,
+      "N": 1753,
+      "O": 457,
+      "P": 54,
+      "Q": 359,
+      "R": 433,
+      "S": 867,
+      "T": 1397
+    }
+  },
+  "month": "2026-12",
+  "municipality": "2580",
+  "source": "SCB, allmänna företagsregistret – egen bearbetning",
+  "workplace_count": 14045
+}

@@ -185,12 +185,208 @@
       "month": "2026-11",
       "previous": 13903,
       "variable": "reklamSparrTyp"
+    },
+    {
+      "current": 14045,
+      "month": "2026-12",
+      "previous": 14007,
+      "variable": "workplace_count"
+    },
+    {
+      "category": "1",
+      "current": 10746,
+      "month": "2026-12",
+      "previous": 10739,
+      "variable": "anstKl"
+    },
+    {
+      "category": "2",
+      "current": 1874,
+      "month": "2026-12",
+      "previous": 1848,
+      "variable": "anstKl"
+    },
+    {
+      "category": "3",
+      "current": 502,
+      "month": "2026-12",
+      "previous": 500,
+      "variable": "anstKl"
+    },
+    {
+      "category": "4",
+      "current": 421,
+      "month": "2026-12",
+      "previous": 419,
+      "variable": "anstKl"
+    },
+    {
+      "category": "6",
+      "current": 116,
+      "month": "2026-12",
+      "previous": 115,
+      "variable": "anstKl"
+    },
+    {
+      "category": "0",
+      "current": 2233,
+      "month": "2026-12",
+      "previous": 2221,
+      "variable": "aeStat"
+    },
+    {
+      "category": "1",
+      "current": 10934,
+      "month": "2026-12",
+      "previous": 10900,
+      "variable": "aeStat"
+    },
+    {
+      "category": "9",
+      "current": 878,
+      "month": "2026-12",
+      "previous": 886,
+      "variable": "aeStat"
+    },
+    {
+      "category": " ",
+      "current": 1085,
+      "month": "2026-12",
+      "previous": 1088,
+      "variable": "sniAvdelning"
+    },
+    {
+      "category": "A",
+      "current": 2690,
+      "month": "2026-12",
+      "previous": 2683,
+      "variable": "sniAvdelning"
+    },
+    {
+      "category": "C",
+      "current": 459,
+      "month": "2026-12",
+      "previous": 454,
+      "variable": "sniAvdelning"
+    },
+    {
+      "category": "D",
+      "current": 18,
+      "month": "2026-12",
+      "previous": 17,
+      "variable": "sniAvdelning"
+    },
+    {
+      "category": "F",
+      "current": 908,
+      "month": "2026-12",
+      "previous": 905,
+      "variable": "sniAvdelning"
+    },
+    {
+      "category": "G",
+      "current": 872,
+      "month": "2026-12",
+      "previous": 866,
+      "variable": "sniAvdelning"
+    },
+    {
+      "category": "H",
+      "current": 270,
+      "month": "2026-12",
+      "previous": 272,
+      "variable": "sniAvdelning"
+    },
+    {
+      "category": "I",
+      "current": 307,
+      "month": "2026-12",
+      "previous": 304,
+      "variable": "sniAvdelning"
+    },
+    {
+      "category": "J",
+      "current": 163,
+      "month": "2026-12",
+      "previous": 161,
+      "variable": "sniAvdelning"
+    },
+    {
+      "category": "K",
+      "current": 388,
+      "month": "2026-12",
+      "previous": 391,
+      "variable": "sniAvdelning"
+    },
+    {
+      "category": "L",
+      "current": 333,
+      "month": "2026-12",
+      "previous": 330,
+      "variable": "sniAvdelning"
+    },
+    {
+      "category": "M",
+      "current": 1177,
+      "month": "2026-12",
+      "previous": 1168,
+      "variable": "sniAvdelning"
+    },
+    {
+      "category": "N",
+      "current": 1753,
+      "month": "2026-12",
+      "previous": 1748,
+      "variable": "sniAvdelning"
+    },
+    {
+      "category": "O",
+      "current": 457,
+      "month": "2026-12",
+      "previous": 454,
+      "variable": "sniAvdelning"
+    },
+    {
+      "category": "Q",
+      "current": 359,
+      "month": "2026-12",
+      "previous": 360,
+      "variable": "sniAvdelning"
+    },
+    {
+      "category": "S",
+      "current": 867,
+      "month": "2026-12",
+      "previous": 868,
+      "variable": "sniAvdelning"
+    },
+    {
+      "category": "T",
+      "current": 1397,
+      "month": "2026-12",
+      "previous": 1396,
+      "variable": "sniAvdelning"
+    },
+    {
+      "category": "1",
+      "current": 13982,
+      "month": "2026-12",
+      "previous": 13945,
+      "variable": "reklamSparrTyp"
+    },
+    {
+      "category": "2",
+      "current": 63,
+      "month": "2026-12",
+      "previous": 62,
+      "variable": "reklamSparrTyp"
     }
   ],
   "grain": "monthly_aggregate",
   "months_observed": [
     "2026-10",
-    "2026-11"
+    "2026-11",
+    "2026-12"
   ],
   "municipality": "2580",
   "privacy": "Ingen individhistorik eller identifierande poster lagras.",
